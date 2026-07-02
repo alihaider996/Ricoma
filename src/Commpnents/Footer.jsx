@@ -5,6 +5,7 @@ import twitter from "../assets/DEV'S TESTING (15)/Twitter White Icon.png";
 import instagram from "../assets/DEV'S TESTING (16)/Instagram White Icon.png";
 import youtube from "../assets/DEV'S TESTING (17)/Youtube White Icon.png";
 import pinterest from "../assets/DEV'S TESTING (18)/Pinterest White Icon.png";
+import { IoMdPlay } from "react-icons/io";
 
 function Footer(){
   const [timeLeft, setTimeLeft] = useState("");
@@ -80,17 +81,23 @@ useEffect(() => {
           </div>
 
           {/* Image */}
-          <div>
-            <img
+          <div className="mt-10 relative w-[260px] md:w-[300px]">
+                     <img
               src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600"
               alt="footer"
               className="rounded-md w-full h-52 object-cover"
             />
+          
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className="w-14 h-14 rounded-full bg-orange-500 flex items-center justify-center text-white text-xl">
+                        <IoMdPlay />
+                      </div>
+                    </div>
+                  </div>
 
             <p className="text-xs text-gray-300 mt-4">
               Elementum lectus suspendisse ipsum.
             </p>
-          </div>
 
         </div>
       </div>

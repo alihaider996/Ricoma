@@ -1,6 +1,8 @@
 import heroImage from "../assets/hero.jpg";
 import Group5846 from "../assets/Group 5846.png";
 
+import { IoMdPlay } from "react-icons/io";
+
 function Hero() {
   return (<section className="bg-[#0057D9] text-white pt-[90px] pb-[120px] px-6 md:px-20 relative overflow-hidden">
 
@@ -17,8 +19,8 @@ function Hero() {
 
         <p className="mt-8 text-[14px] leading-6 text-gray-100">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem nec aenean leo pulvinar morbi pulvinar sagittis, hac massa. Vulputate bibendum et in mattis nec duis nec, magna. Nunc, mattis purus dolor risus commodo. Tempus molestie morbi ultrices nunc.<span className=" bg-yellow-400 text-black font-bold ml-1 px-1 py-1">
-          Semper nam ridiculus duis bibendum risus,arcu.
-        </span>
+            Semper nam ridiculus duis bibendum risus,arcu.
+          </span>
         </p>
 
         <div className="block mt-1">
@@ -29,8 +31,8 @@ function Hero() {
 
         <p className="mt-8 text-[14px] leading-8 text-gray-100">
           Nulla ut elementum, nibh viverra pharetra eu. Aliquet sem condimentum posuere cursus quis risus. Mauris, auctor ridiculus blandit lacus. Porttitor diam a amet pharetra tellus, senectus augue. Id sed a quis morbi ac odio cursus metus sit. Sapien ut non eu non egestas non mauris. Elit, scelerisque mauris aenean justo.<span className=" bg-yellow-400 text-black font-bold ml-1 px-1 py-1">
-             Porttitor diam a amet pharetra tellus, senectus augue. Id sed a quis morbi ac odio cursus metus sit. Sapien ut non eu non egestas non mauris. Elit, scelerisque mauris aenean justo.
-        </span>
+            Porttitor diam a amet pharetra tellus, senectus augue. Id sed a quis morbi ac odio cursus metus sit. Sapien ut non eu non egestas non mauris. Elit, scelerisque mauris aenean justo.
+          </span>
         </p>
 
         <div className="mt-10 relative w-[260px] md:w-[300px]">
@@ -42,7 +44,7 @@ function Hero() {
 
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="w-14 h-14 rounded-full bg-orange-500 flex items-center justify-center text-white text-xl">
-              ▶
+              <IoMdPlay />
             </div>
           </div>
         </div>
